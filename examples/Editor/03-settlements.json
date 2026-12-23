@@ -1,0 +1,9 @@
+{
+  "command": "terraform_planet",
+  "requestId": "coastlines",
+  "turn": 88,
+  "bodyId": "sample-01-a",
+  "expectedVisualRevision": 2,
+  "age": 500,
+  "reason": "Complete the settlement stage"
+}

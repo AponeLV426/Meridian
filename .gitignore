@@ -1,0 +1,27 @@
+# Local work, browser recordings and generated output
+/scratch/
+/dist/
+/out/
+/exports/
+/private/
+/backups/
+/node_modules/
+/playwright-report/
+/test-results/
+*.zip
+*.mp4
+*.webm
+*.wav
+*.dat
+*.log
+*.tmp
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

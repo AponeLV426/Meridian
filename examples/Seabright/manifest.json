@@ -1,0 +1,58 @@
+{
+  "format": "meridian.planet-visual",
+  "version": 1,
+  "generatorVersion": "3.0.0",
+  "recipeVersion": 1,
+  "campaignId": null,
+  "systemId": null,
+  "bodyId": null,
+  "gameSeed": null,
+  "textureId": "meridian-seabright",
+  "name": "Seabright",
+  "visualRevision": 1,
+  "parentRevision": null,
+  "restoredFrom": null,
+  "preset": "temperate",
+  "fallbackKind": "temperate",
+  "terrainSeed": 48271,
+  "terrainScale": 50,
+  "relief": 57,
+  "terraformStage": null,
+  "terraformYear": null,
+  "recipe": "recipe.json",
+  "textures": {
+    "day": "Packed/PlanetDay.png",
+    "data": "Packed/PlanetData.png"
+  },
+  "atmosphere": {
+    "strength": 0.58,
+    "colour": "#4295ed",
+    "cloudDriftDegreesPerSecond": 0.25
+  },
+  "rings": null,
+  "effects": null,
+  "checksumsSHA256": {
+    "recipe.json": "5c3669226d01c969a980dea84954942e44503856d0ecbb099ee7de70a6d99819",
+    "Textures/day.png": "c46d3b346bcbf90fb198b20956bfe04a1239b7b40a77793379761f60e3a6c21b",
+    "Textures/height.png": "d82e5b6ab900421bfd60ae854b3391202b58eb7015ed32f2dbd7338b5f21d63c",
+    "Textures/land.png": "19b7148ed92f7c52d55271dc34e5dc60ad82561457c85736aa5a1bffc9182f57",
+    "Textures/cities.png": "8779004316380a9e0a612569a80cf9de816408f6049a4b33c55f4173d2c1c444",
+    "Textures/clouds.png": "8820de9c0aea4fc2f2591279585ff754acb6f72ca27db8143aa51ca21c668437",
+    "Packed/PlanetDay.png": "c46d3b346bcbf90fb198b20956bfe04a1239b7b40a77793379761f60e3a6c21b",
+    "Packed/PlanetData.png": "5c95ddb275ca4f9a89f157a00fc79bb0351a6a3bcff45324413569ab1dfef907"
+  },
+  "kind": "temperate",
+  "moon": false,
+  "seed": 48271,
+  "width": 2048,
+  "height": 1024,
+  "orientation": "north up, +Z at u=0, +X at u=0.25",
+  "dataRGBA": [
+    "height",
+    "land",
+    "cities",
+    "clouds"
+  ],
+  "colour": "day sRGB, data linear, straight alpha",
+  "note": "Use the day texture as sRGB. Treat the packed texture as linear data and preserve its alpha channel."
+}

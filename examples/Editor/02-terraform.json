@@ -1,0 +1,14 @@
+{
+  "command": "terraform_planet",
+  "requestId": "new-oceans",
+  "turn": 45,
+  "bodyId": "sample-01-a",
+  "expectedVisualRevision": 1,
+  "years": 500,
+  "age": 200,
+  "target": {
+    "water": 56,
+    "settlement": 77
+  },
+  "reason": "Add oceans to the existing terrain"
+}

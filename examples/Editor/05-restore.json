@@ -1,0 +1,9 @@
+{
+  "command": "restore_planet_appearance",
+  "requestId": "restore",
+  "turn": 124,
+  "bodyId": "sample-01-a",
+  "expectedVisualRevision": 4,
+  "restoreRevision": 3,
+  "reason": "Return to the settled surface"
+}

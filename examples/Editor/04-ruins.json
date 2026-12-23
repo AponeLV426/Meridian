@@ -1,0 +1,16 @@
+{
+  "command": "change_planet_appearance",
+  "requestId": "fading-lights",
+  "turn": 112,
+  "bodyId": "sample-01-a",
+  "expectedVisualRevision": 3,
+  "preset": "ruins",
+  "preserveGeography": true,
+  "timelinePolicy": "preserve",
+  "settings": {
+    "water": 56,
+    "extent": 90,
+    "power": 18
+  },
+  "reason": "Dim the city lights and preserve the coastline"
+}

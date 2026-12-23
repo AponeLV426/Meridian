@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian · Planet &amp; star studio</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header>
+  <div class="brand"><svg width="37" height="37" viewBox="0 0 42 42" fill="none" stroke="currentColor"><circle cx="21" cy="21" r="13.8" stroke-width="2.1"/><ellipse cx="21" cy="21" rx="20" ry="5.6" transform="rotate(-32 21 21)" stroke-width="1.8"/><path d="M10 26q14 1 17-17M15 33q15-9 17-20" stroke-width="1.6"/><circle cx="35" cy="6" r="1.7" fill="currentColor"/></svg>Meridian</div>
+  <nav aria-label="Workspace"><button id="studio" class="selected" data-i="globe">Planets</button><button id="stellar" data-i="sun">Stars</button><button id="terraform" data-i="terrain" title="Terraform a planet">Terraform</button><button id="batch" data-i="grid">Batch</button></nav>
+  <div class="grow"></div>
+  <button id="open" class="quiet" data-i="folder" title="Open planet or star recipes, a timeline, a star chart or a system request"><span>Open</span></button>
+  <input type="file" id="recipeFile" accept=".json" hidden>
+  <button id="save" class="quiet" data-i="save" title="Save recipe"><span>Save recipe</span></button>
+  <button id="export" class="primary" data-i="download">Export maps</button>
+</header>
+<main id="editor">
+  <aside id="inspector">
+    <div class="asidehead"><h2>Planet settings</h2><div class="grow"></div>
+      <button id="undo" data-i="undo" title="Undo (Ctrl+Z)"></button><button id="redo" data-i="redo" title="Redo (Ctrl+Y)"></button>
+      <button id="reset" data-i="reset" title="Reset to starter world"></button></div>
+    <div class="scroll" id="fields"></div>
+    <div class="project-link"><a href="https://github.com/AponeLV426" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="AponeLV426 on GitHub (opens in a new tab)">GitHub <span>/</span> AponeLV426<svg viewBox="0 0 16 16" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a><button type="button" id="showLicence" aria-haspopup="dialog">Licence</button></div>
+  </aside>
+  <aside id="evolution" hidden>
+    <div class="asidehead"><h2>Terraforming</h2><div class="grow"></div><button id="undoPlan" data-i="reset" title="Reset the timeline"></button></div>
+    <div class="scroll">
+      <fieldset class="choose">
+        <div class="control"><label for="origin">Starting surface</label><select id="origin">
+          <option value="current">Current planet</option><option value="rock">Barren rock</option><option value="arid">Arid desert</option>
+          <option value="ice">Icebound</option><option value="toxic">Toxic atmosphere</option></select></div>
+        <div class="control"><label>Duration in years<input type="number" id="years" min="100" max="5000" step="1"></label></div>
+        <div class="seedNote"><span data-i="terrain"></span><span id="seedNote"></span></div>
+      </fieldset>
+      <div class="goal"><h3>Target conditions</h3><fieldset id="goals"></fieldset></div>
+      <div class="planTools">
+        <button id="applyStage" data-i="globe">Edit this stage in Planets</button>
+        <button id="exportSequence" data-i="download">Export all six stages</button>
+        <button id="movie" data-i="play">Save time-lapse</button>
+      </div>
+    </div>
+  </aside>
+  <section id="workspace">
+    <div id="stage">
+      <canvas id="stars"></canvas><canvas id="globe" tabindex="0" aria-label="Planet preview. Drag or use arrow keys to rotate. Scroll to zoom."></canvas>
+      <div id="identity"><div><input id="name" maxlength="60" aria-label="Planet name" spellcheck="false"><button id="rename" title="Rename planet" data-i="edit"></button></div>
+        <p><span id="kind"></span><b>·</b><span id="stat"></span></p>
+        <button id="applyLight" type="button" hidden><i></i><span></span></button></div>
+      <div id="quality" role="status"><i></i><span>Opening world</span></div>
+      <div id="views">
+        <button id="north" title="View north pole" aria-label="View north pole">N</button>
+        <button id="home" data-i="target" title="Reset view"></button>
+        <button id="south" title="View south pole" aria-label="View south pole">S</button>
+        <hr><button id="zoomIn" data-i="plus" title="Zoom in"></button>
+        <button id="zoomOut" data-i="minus" title="Zoom out"></button>
+        <button id="focus" data-i="expand" title="Full preview (F)"></button>
+      </div>
+      <div id="toolbar">
+        <button id="play" data-i="pause" title="Pause motion (Space)"></button>
+        <select id="speed" title="Playback speed" aria-label="Playback speed">
+          <option value=".5">0.5×</option><option value="1" selected>1×</option><option value="3">3×</option><option value="10">10×</option>
+        </select>
+        <em></em><span class="sun" data-i="sun"></span><label for="sun" id="exposureLabel">Exposure</label>
+        <input id="sun" type="range" min="-180" max="180" aria-label="Light direction" title="Light direction">
+        <output id="angle"></output><em></em>
+        <button id="camera" data-i="camera" title="Save a transparent PNG preview"></button>
+        <button id="review" data-i="inspect" title="Compare lighting, poles and chart sizes">Review</button>
+      </div>
+      <div id="mapView" hidden>
+        <canvas id="flat"></canvas><div class="flathead"><h2 id="mapTitle"></h2><span id="mapDetails"></span>
+        <div class="grow"></div><button id="mapSave" data-i="download">Save PNG</button><button id="closeMap" data-i="close" title="Return to globe"></button></div>
+        <small>Scroll to zoom · Drag to pan · Double-click to fit</small>
+      </div>
+    </div>
+    <div id="tray"><div class="trayhead"><h3>Texture maps</h3><span id="resolution"></span><div class="grow"></div><span class="muted" id="mapFamily">Planet &nbsp; / &nbsp; 2:1</span></div><div id="maps"></div></div>
+    <section id="timeline" hidden>
+      <div class="timelineTop"><button id="runYears" data-i="play" title="Play the timeline"></button>
+        <strong id="yearLabel"></strong><input type="range" min="0" max="500" step="1" id="timeSlider" aria-label="Terraforming year">
+        <span id="endYear"></span></div>
+      <div id="epochs"></div>
+    </section>
+  </section>
+</main>
+<main id="batchPage" hidden>
+  <aside><div class="asidehead"><h2>Batch settings</h2></div>
+    <div class="scroll batchSettings">
+      <div class="base"><canvas id="original" width="104" height="104"></canvas><div><small>Based on</small><strong id="baseName"></strong><p id="baseKind"></p></div></div>
+      <label><span id="countLabel">Worlds</span> <input type="number" id="count" value="8" min="1" max="100"></label>
+      <label>Batch seed <div class="row"><input type="number" id="batchSeed" min="0" max="2147483647" value="19031"><button id="rollBatch" data-i="dice" title="New batch seed"></button></div></label>
+      <label>Variation <output id="spreadText">25%</output></label><input id="spread" aria-label="Variation" type="range" min="0" max="100" value="25">
+      <div class="scale"><span>Subtle</span><span>Wide</span></div>
+      <h3>Keep fixed</h3><div id="locks"></div><p id="batchHelp"></p>
+      <button id="generate" class="primary" data-i="grid">Generate batch</button>
+    </div>
+  </aside>
+  <section class="gallery">
+    <div class="galleryhead"><div><h1>Worlds</h1><p id="selectedCount"></p></div><div class="grow"></div>
+      <button id="selectAll">Select all</button><button id="selectNone">Clear</button>
+      <button id="saveBatch" data-i="save">Save recipes</button><button id="saveJob" hidden data-i="download">System request</button></div>
+    <div id="cards"></div>
+  </section>
+</main>
+<dialog id="starLibrary">
+  <div class="dialoghead"><h2>Star library</h2><div class="grow"></div>
+    <button id="allStars" data-i="grid" title="Replace the current star batch with these examples">All in Batch</button>
+    <button id="closeLibrary" title="Close library" data-i="close"></button></div>
+  <p class="hint">Pick an example to edit. Undo returns to your previous star.</p>
+  <div id="starExamples"></div>
+</dialog>
+<dialog id="chart">
+  <div class="dialoghead"><h2>Choose a star system</h2><div class="grow"></div><button id="cancelChart" title="Close chart" data-i="close"></button></div>
+  <div class="body">
+    <h2 id="chartTitle"></h2><p id="chartNote" class="hint"></p>
+    <div class="chartModes"><button id="chartPlanets" data-i="globe">Planets</button><button id="chartStars" data-i="sun">Stars</button></div>
+    <label for="chartFilter">Find a system</label>
+    <input id="chartFilter" type="search" placeholder="Search by name or system ID">
+    <select id="chartSystem" size="6" aria-label="System"></select>
+    <label for="campaign">Collection key</label>
+    <input id="campaign" type="text" maxlength="128" spellcheck="false">
+    <p class="hint">Keep the same key for this chart. Use a different one for another collection. The original chart stays untouched.</p>
+    <p id="chartStatus" role="status"></p><button id="importSystem" class="primary" data-i="globe">Open in Batch</button>
+  </div>
+</dialog>
+<dialog id="compare"><div class="dialoghead"><h2>Planet review</h2><div class="grow"></div>
+  <button id="turn" data-i="reset">360° spin</button>
+  <button id="saveSheet" data-i="download">Save sheet</button><button id="closeCompare" data-i="close" title="Close review"></button></div>
+  <canvas id="sheet"></canvas>
+  <div class="motionRow"><select id="motionMode" aria-label="Animation type"><option value="spin">Full rotation</option><option value="motion">Live motion</option></select>
+    <button id="saveMotion" data-i="download">Save animation</button><small>512 px · WebP</small></div>
+</dialog>
+<dialog id="progress"><div class="dialoghead"><h2>Exporting planet maps</h2></div>
+  <div class="body"><p id="job"></p><progress id="bar" max="1"></progress><p id="jobHint"></p>
+    <button id="cancel">Cancel export</button></div>
+</dialog>
+<dialog id="licence" aria-labelledby="licenceTitle">
+  <form method="dialog"><h2 id="licenceTitle">Meridian Software Licence</h2><button aria-label="Close licence" autofocus>Close</button></form>
+  <div class="licence-body">/*LICENCE*/</div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script id="generator">/*CORE*/</script>
+<script id="shader" type="text/plain">/*SHADER*/</script>
+<script id="starShader" type="text/plain">/*STAR_SHADER*/</script>
+<script id="starter" type="application/octet-stream">/*STARTER*/</script>
+<script>/*APP*/</script>
+</body></html>

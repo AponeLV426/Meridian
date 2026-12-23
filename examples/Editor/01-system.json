@@ -1,0 +1,36 @@
+{
+  "command": "generate_system_visuals",
+  "campaignId": "survey",
+  "requestId": "first-pass",
+  "systemId": "sample-01",
+  "turn": 1,
+  "reason": "Create the initial set of surfaces",
+  "bodies": [
+    {
+      "bodyId": "sample-01-a",
+      "name": "Iris I",
+      "gameSeed": -1981743,
+      "preset": "rock",
+      "settings": {
+        "scale": 57,
+        "craters": 12
+      }
+    },
+    {
+      "bodyId": "sample-01-b",
+      "name": "Iris II",
+      "gameSeed": 9128,
+      "preset": "crystal"
+    },
+    {
+      "bodyId": "sample-01-c",
+      "name": "Iris III",
+      "gameSeed": -2147483648,
+      "preset": "gas",
+      "settings": {
+        "rings": true,
+        "material": "stone"
+      }
+    }
+  ]
+}

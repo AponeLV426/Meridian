@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "title": "Example star chart",
+  "width": 24,
+  "height": 18,
+  "seed": 36214,
+  "systems": [
+    {
+      "id": "sample-01",
+      "name": "Iris",
+      "primary": "Iris",
+      "kind": "gold",
+      "seed": 24681,
+      "hex": {
+        "q": 3,
+        "r": 6
+      },
+      "bodies": [
+        {
+          "id": "sample-01-a",
+          "name": "Iris I",
+          "kind": "rock",
+          "seed": -1981743
+        },
+        {
+          "id": "sample-01-b",
+          "name": "Iris II",
+          "kind": "temperate",
+          "seed": 9128,
+          "cities": 0.74
+        },
+        {
+          "id": "sample-01-belt",
+          "name": "Inner belt",
+          "kind": "belt",
+          "seed": 19592
+        },
+        {
+          "id": "sample-01-c",
+          "name": "Iris III",
+          "kind": "gas",
+          "rings": true,
+          "seed": 52839
+        },
+        {
+          "id": "sample-01-d",
+          "name": "Iris IV",
+          "kind": "ice",
+          "seed": -72918
+        }
+      ]
+    },
+    {
+      "id": "sample-02",
+      "name": "Ember",
+      "primary": "Ember A",
+      "companions": [
+        "Ember B"
+      ],
+      "kind": "orange",
+      "seed": -829140,
+      "hex": {
+        "q": 5,
+        "r": 4
+      },
+      "bodies": [
+        {
+          "id": "sample-02-a",
+          "name": "Ember I",
+          "kind": "arid",
+          "seed": 692981
+        }
+      ]
+    },
+    {
+      "id": "sample-03",
+      "name": "Pearl",
+      "kind": "blue",
+      "seed": 108842,
+      "hex": {
+        "q": 12,
+        "r": 2
+      },
+      "bodies": [
+        {
+          "id": "sample-03-a",
+          "name": "Pearl I",
+          "kind": "ocean",
+          "seed": -28395
+        }
+      ]
+    },
+    {
+      "id": "sample-04",
+      "name": "Solitude",
+      "kind": "rogue",
+      "seed": 91436,
+      "hex": {
+        "q": 14,
+        "r": 11
+      },
+      "bodies": [
+        {
+          "id": "sample-04-a",
+          "name": "Solitude",
+          "kind": "ice",
+          "seed": 21575
+        }
+      ]
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "nebula",
+      "hex": {
+        "q": 4,
+        "r": 5
+      },
+      "density": 0.83
+    },
+    {
+      "kind": "blue",
+      "hex": {
+        "q": 12,
+        "r": 2
+      },
+      "density": 0.7
+    },
+    {
+      "kind": "dark",
+      "hex": {
+        "q": 14,
+        "r": 11
+      },
+      "density": 0.94
+    }
+  ]
+}

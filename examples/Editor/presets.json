@@ -1,0 +1,4246 @@
+{
+  "format": "meridian.planet-presets",
+  "version": 1,
+  "recipeVersion": 1,
+  "generatorVersion": "3.0.0",
+  "gameSeed": {
+    "type": "integer",
+    "min": -2147483648,
+    "max": 2147483647
+  },
+  "terrainSeed": {
+    "type": "integer",
+    "min": 0,
+    "max": 2147483647
+  },
+  "constraints": [
+    "outer >= inner + 0.05",
+    "Terrain seed and body ID stay independent."
+  ],
+  "presets": [
+    {
+      "id": "temperate",
+      "label": "Temperate",
+      "fallbackKind": "temperate",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 51,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 54,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 14,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 68,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 44,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 58,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#4295ed",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "ocean",
+      "label": "Ocean",
+      "fallbackKind": "ocean",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 94,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 51,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 80,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 7,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 28,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 54,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#36a4ff",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "arid",
+      "label": "Arid",
+      "fallbackKind": "arid",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 70,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 12,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 19,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ff9c54",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "venus",
+      "label": "Venus-like",
+      "fallbackKind": "arid",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 98,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 20,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 95,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 91,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ffd285",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "lava",
+      "label": "Volcanic",
+      "fallbackKind": "arid",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "lava",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 100,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 87,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 32,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ff5625",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "rock",
+      "label": "Airless rock",
+      "fallbackKind": "rock",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 75,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#a59f99",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "ice",
+      "label": "Ice world",
+      "fallbackKind": "ice",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 35,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 8,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 92,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 5,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 23,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#82c9f8",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "gas",
+      "label": "Gas giant",
+      "fallbackKind": "gas",
+      "moon": false,
+      "parameters": {
+        "haze": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ebbb81",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "bands": {
+          "default": 14,
+          "type": "integer",
+          "min": 4,
+          "max": 32
+        },
+        "wind": {
+          "default": 1.6,
+          "type": "number",
+          "min": -6,
+          "max": 6
+        },
+        "shear": {
+          "default": 65,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "storms": {
+          "default": 78,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "gasPalette": {
+          "default": "amber",
+          "type": "string",
+          "enum": [
+            "amber",
+            "azure",
+            "jade",
+            "rose",
+            "pearl"
+          ]
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 0,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "blue",
+      "label": "Ice giant",
+      "fallbackKind": "gas",
+      "moon": false,
+      "parameters": {
+        "haze": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#60ddfa",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "bands": {
+          "default": 10,
+          "type": "integer",
+          "min": 4,
+          "max": 32
+        },
+        "wind": {
+          "default": 2.1,
+          "type": "number",
+          "min": -6,
+          "max": 6
+        },
+        "shear": {
+          "default": 65,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "storms": {
+          "default": 51,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "gasPalette": {
+          "default": "azure",
+          "type": "string",
+          "enum": [
+            "amber",
+            "azure",
+            "jade",
+            "rose",
+            "pearl"
+          ]
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 0,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "moon",
+      "label": "Rocky moon",
+      "fallbackKind": "rock",
+      "moon": true,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 32,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 95,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#a59f99",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "frost",
+      "label": "Ice moon",
+      "fallbackKind": "ice",
+      "moon": true,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 35,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 8,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 100,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 21,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#82c9f8",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "titan",
+      "label": "Titan-like moon",
+      "fallbackKind": "ice",
+      "moon": true,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 35,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 12,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "methane",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 16,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 67,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "clouds": {
+          "default": 66,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 83,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ffac43",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        }
+      },
+      "featureNames": null
+    },
+    {
+      "id": "ecumenopolis",
+      "label": "Ecumenopolis",
+      "fallbackKind": "temperate",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 21,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 3,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 51,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 54,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 100,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 13,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 35,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#86b8f5",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 96,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 83,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#ffbd65",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "District coverage",
+        "Transit lights"
+      ]
+    },
+    {
+      "id": "shattered",
+      "label": "Shattered",
+      "fallbackKind": "rock",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 22,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 11,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#ff6226",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 68,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 93,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#ff5117",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "debris": {
+          "default": 76,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        }
+      },
+      "featureNames": [
+        "Rift width",
+        "Magma glow"
+      ]
+    },
+    {
+      "id": "toxic",
+      "label": "Toxic",
+      "fallbackKind": "arid",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 42,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "acid",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 61,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 66,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#c0e454",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 52,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#e2ff53",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "Corrosion",
+        "Chemical glow"
+      ]
+    },
+    {
+      "id": "crystal",
+      "label": "Crystal",
+      "fallbackKind": "rock",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 29,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#aa8aff",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 67,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 78,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#8af5ff",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "Crystal fields",
+        "Reflectivity"
+      ]
+    },
+    {
+      "id": "luminous",
+      "label": "Bioluminescent",
+      "fallbackKind": "temperate",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 59,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 51,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 88,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 4,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 22,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 42,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#536cfd",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 71,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 83,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#1affdf",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "Bloom coverage",
+        "Bioluminescence"
+      ]
+    },
+    {
+      "id": "artificial",
+      "label": "Artificial",
+      "fallbackKind": "rock",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 14,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 77,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 7,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#69c4ff",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 73,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 85,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#4fdfff",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "Panel complexity",
+        "Reactor power"
+      ]
+    },
+    {
+      "id": "ruins",
+      "label": "Dead civilisation",
+      "fallbackKind": "arid",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 57,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 15,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 64,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 3,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 78,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.78,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 17,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 29,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#bb9372",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 79,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 37,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#ff974d",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "featureNames": [
+        "Decay",
+        "Residual power"
+      ]
+    },
+    {
+      "id": "rogue",
+      "label": "Rogue",
+      "fallbackKind": "ice",
+      "moon": false,
+      "parameters": {
+        "weatherSeed": {
+          "default": 13709,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "citySeed": {
+          "default": 7682,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "scale": {
+          "default": 50,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "relief": {
+          "default": 35,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "water": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "liquid": {
+          "default": "water",
+          "type": "string",
+          "enum": [
+            "water",
+            "methane",
+            "brine",
+            "ammonia",
+            "lava",
+            "acid"
+          ]
+        },
+        "warmth": {
+          "default": 8,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "moisture": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "ice": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "crust": {
+          "default": 100,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "craters": {
+          "default": 18,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "volcanism": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "settlement": {
+          "default": 0,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "cities": {
+          "default": 0.92,
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        "clouds": {
+          "default": 4,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "haze": {
+          "default": 9,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tint": {
+          "default": "#7384be",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "cloudSpeed": {
+          "default": 0.25,
+          "type": "number",
+          "min": -3,
+          "max": 3
+        },
+        "rings": {
+          "default": false,
+          "type": "boolean"
+        },
+        "ringSeed": {
+          "default": 1014,
+          "type": "integer",
+          "min": 0,
+          "max": 2147483647
+        },
+        "style": {
+          "default": "banded",
+          "type": "string",
+          "enum": [
+            "banded",
+            "dust",
+            "filaments",
+            "broken"
+          ]
+        },
+        "material": {
+          "default": "frost",
+          "type": "string",
+          "enum": [
+            "frost",
+            "stone",
+            "carbon",
+            "copper"
+          ]
+        },
+        "inner": {
+          "default": 1.24,
+          "type": "number",
+          "min": 1.05,
+          "max": 1.9
+        },
+        "outer": {
+          "default": 2.12,
+          "type": "number",
+          "min": 1.2,
+          "max": 3
+        },
+        "opacity": {
+          "default": 82,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "tilt": {
+          "default": 23,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "roll": {
+          "default": -17,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "longitude": {
+          "default": 30,
+          "type": "number",
+          "min": 0,
+          "max": 360
+        },
+        "latitude": {
+          "default": 12,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "light": {
+          "default": -55,
+          "type": "number",
+          "min": -180,
+          "max": 180
+        },
+        "elevation": {
+          "default": 22,
+          "type": "number",
+          "min": -90,
+          "max": 90
+        },
+        "spin": {
+          "default": 1.6,
+          "type": "number",
+          "min": -20,
+          "max": 20
+        },
+        "extent": {
+          "default": 62,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "power": {
+          "default": 78,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        },
+        "accent": {
+          "default": "#ff7042",
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "starlight": {
+          "default": 3,
+          "type": "number",
+          "min": 0,
+          "max": 100
+        }
+      },
+      "featureNames": [
+        "Vent coverage",
+        "Internal heat"
+      ]
+    }
+  ]
+}
